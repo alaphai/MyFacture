@@ -1,0 +1,22 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dépendances
+node_modules/
+
+# Fichiers générés
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Système
+.DS_Store
+Thumbs.db
